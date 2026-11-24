@@ -372,8 +372,7 @@
     };
   };
 
-  // --- API terminal (typed) --------------------------------------------
-  // --- GreenShift: carbon-aware scheduling dashboard --------------------
+  // --- GreenShift: carbon-aware job scheduling (illustrative) --------------------
   demos.greenshift = (root) => {
     const svg = root.querySelector("svg");
     const NS = "http://www.w3.org/2000/svg";
@@ -447,7 +446,7 @@
       reset();
       timer = setTimeout(() => {
         if (!running) return;
-        status.textContent = "4 deferrable workloads found";
+        status.textContent = "4 flexible jobs found";
         timer = setTimeout(() => {
           if (!running) return;
           status.textContent = "rescheduling into low-carbon windows";

@@ -6,7 +6,7 @@
     <title>Artyom Simitian, Software Engineer</title>
     <meta
       name="description"
-      content="Artyom Simitian is a Computer Science senior at CSUN who builds backend systems, data pipelines, and algorithm visualizers. Open to Summer 2027 software engineering internships."
+      content="Artyom Simitian is a Computer Science senior at CSUN who builds backend systems, data pipelines, and algorithm visualizers. Open to new-grad software engineering roles starting mid-2027."
     />
     <meta name="author" content="Artyom Simitian" />
     <meta name="theme-color" content="#e3e8f0" />
@@ -104,8 +104,8 @@
 
         <p class="hero-lede" id="lede">
           I build backend systems, data pipelines, and tools that make algorithms visible.
-          Right now I'm a Software Engineer Intern at FCP Euro and looking for a Summer 2027
-          software engineering internship.
+          Right now I'm a Software Engineer Intern at FCP Euro, graduating in May 2027 and
+          looking for new-grad software engineering roles starting mid-2027.
         </p>
         <div class="lede-tools">
           <button type="button" class="tokenize-btn" id="tokenize" aria-pressed="false">Tokenize this sentence</button>
@@ -146,12 +146,17 @@
             <svg class="demo-svg" viewBox="0 0 800 440" preserveAspectRatio="xMidYMid meet"></svg>
           </div>
           <div class="project-text">
-            <p class="project-when">In progress · Kubernetes, carbon-intensity forecasting</p>
+            <p class="project-when">Fall 2026 to present · Python, pytest · Senior project, 4-person team</p>
             <h3>GreenShift</h3>
             <p>
-              A carbon-aware Kubernetes scheduler. It forecasts grid carbon intensity, identifies
-              which workloads can be delayed or moved, and schedules them into lower-carbon windows
-              without missing deadlines. A sustainability dashboard reports the emissions saved.
+              A carbon-aware job scheduler in Python that shifts flexible jobs into cleaner-grid
+              hours. In simulation on real CAISO grid data, it cut CO2 emissions 10–16% versus FIFO
+              across 200 jobs and 5 random seeds, with zero missed deadlines. I built the CAISO
+              OASIS data pipeline (forecast downloader, cleaning, and actual-emissions importer)
+              and wrote all 83 pytest tests.
+            </p>
+            <p class="project-links">
+              <a href="https://github.com/Greenshift-490/Greenshift" target="_blank" rel="noopener noreferrer">Source</a>
             </p>
           </div>
         </article>
@@ -223,7 +228,7 @@
             </div>
           </div>
           <div class="project-text">
-            <p class="project-when">In progress · Flutter, Firebase Auth, Firestore</p>
+            <p class="project-when">Spring 2026 · Flutter, Firebase Auth, Firestore</p>
             <h3>Align</h3>
             <p>
               A cross-platform task app with Google sign-in and real-time Firestore sync, built to
@@ -265,16 +270,15 @@
           <div>
             <h3>Software Engineer Intern, FCP Euro</h3>
             <ul>
-              <li>Build AI-powered automations with Python, LLM APIs, and custom AI skills that cut the time spent on repetitive catalog data review and enrichment.</li>
-              <li>Develop internal tools and applications the catalog team uses every day, turning manual processes into repeatable, scalable workflows.</li>
-              <li>Validate SKUs, product attributes, fitment data, and category mappings with SQL and Python to reduce catalog errors and improve eCommerce data accuracy.</li>
-              <li>Work with the catalog and product team to document recurring data issues and improve review processes.</li>
+              <li>Co-developed Image Helper, an internal Python and fabric.js web app that turns a kit URL into a proportionally scaled canvas of its parts, letting 5 teammates build kit images without Photoshop (about 5 minutes saved per kit).</li>
+              <li>Built a Python and Playwright automation that bulk-corrects known fitment errors (year/make/model, engine size and type) through a catalog admin UI with no API, fixing 10,000+ SKU applications with change logging and saving 30+ hours of manual edits.</li>
+              <li>Automated the product image workflow with a Python script that formats and names images to company conventions, uploads them across multiple shared drives, and generates the data-sheet upload file, cutting processing time per image by 80%.</li>
             </ul>
           </div>
         </div>
 
         <div class="exp-row">
-          <div class="exp-when">Expected 2027</div>
+          <div class="exp-when">Expected May 2027</div>
           <div>
             <h3>B.S. Computer Science, minor in Mathematics, CSU Northridge</h3>
             <p class="courses">
@@ -288,8 +292,8 @@
         <div class="exp-row exp-stack">
           <div class="exp-when">Tools I reach for</div>
           <div>
-            <p>Python, TypeScript, JavaScript, C++, Java, Dart, SQL</p>
-            <p>React, Node.js, Express, Prisma, PostgreSQL, Docker, Redis, Flutter, Firebase, PyTorch, Pytest, Git</p>
+            <p>Python, SQL, JavaScript, TypeScript, Java, C++</p>
+            <p>React, Vite, Playwright, pytest, fabric.js, Docker, Git</p>
           </div>
         </div>
       </section>
@@ -329,7 +333,7 @@
         <p class="contact-links">
           <a href="https://github.com/ArtyomSimitian" target="_blank" rel="noopener noreferrer">GitHub</a>
           <a href="https://linkedin.com/in/artyom-simitian" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-          <a class="is-primary" href="./assets/Artyom Simitian Resume 2026.pdf" target="_blank" rel="noopener noreferrer">Résumé (PDF)</a>
+          <a class="is-primary" href="./assets/Artyom_Simitian_Resume.pdf" download="Artyom_Simitian_Resume.pdf" target="_blank" rel="noopener noreferrer">Résumé (PDF)</a>
         </p>
       </section>
     </main>
@@ -339,6 +343,6 @@
       <span>Built by hand with HTML, CSS, and JavaScript. No frameworks.</span>
     </footer>
 
-    <script src="script.js?v=7" defer></script>
+    <script src="script.js?v=8" defer></script>
   </body>
 </html>

@@ -23,8 +23,8 @@ Fonts: Manrope for display and body text, IBM Plex Mono for data labels, via Goo
   `data-demo` name, stack line, title, description, and links. Demos live in `script.js` as `demos.<name>`; a static image works too: put it in
   `assets/` as a ~1200 px-wide WebP.
 - **Change colors:** edit the tokens in `:root` in `style.css` (`--surface`, `--text`, `--accent` blue, `--warm` orange). The soft shadows come from `--shade` and `--light`.
-- **Résumé:** replace `assets/Artyom Simitian Resume 2026.pdf` and update the two links that
-  point at it.
+- **Résumé:** replace `assets/Artyom_Simitian_Resume.pdf` (keep the filename so the link in
+  `index.html` keeps working).
 
 ## Local preview
 
