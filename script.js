@@ -117,6 +117,21 @@
         }
       }
     },
+    *selection(a) {
+      const n = a.length;
+      for (let i = 0; i < n; i++) {
+        let min = i;
+        for (let j = i + 1; j < n; j++) {
+          yield { type: "compare", i: min, j };
+          if (a[j] < a[min]) min = j;
+        }
+        if (min !== i) {
+          [a[i], a[min]] = [a[min], a[i]];
+          yield { type: "swap", i, j: min };
+        }
+        yield { type: "placed", i };
+      }
+    },
     *quick(a) {
       function* part(lo, hi) {
         if (lo >= hi) {
@@ -170,7 +185,7 @@
       yield* rec(0, a.length - 1);
     },
   };
-  const delays = { bubble: 34, insertion: 40, quick: 65, merge: 60 };
+  const delays = { bubble: 34, insertion: 40, selection: 38, quick: 65, merge: 60 };
 
   /* =====================================================================
      HERO: the name sorts itself
@@ -323,7 +338,7 @@
     const cv = root.querySelector("canvas");
     const ctx = cv.getContext("2d");
     const N = 48;
-    let a, gen, raf, highlight = [], placed = new Set(), running = false, pauseUntil = 0;
+    let a, gen, raf, highlight = [], placed = new Set(), running = false, pauseUntil = 0, needsReset = false;
     const reset = () => {
       a = shuffle(Array.from({ length: N }, (_, i) => i + 1));
       gen = sorts.quick(a);
@@ -348,13 +363,13 @@
       if (!running) return;
       if (t > pauseUntil && t >= nextStep) {
         nextStep = t + STEP_MS;
+        if (needsReset) { reset(); needsReset = false; }
         const r = gen.next();
         if (r.done) {
           placed = new Set(a.map((_, i) => i));
           highlight = [];
-          draw();
           pauseUntil = t + 2600;
-          reset();
+          needsReset = true;
         } else {
           const op = r.value;
           if (op.type === "compare") highlight = [op.i, op.j];
