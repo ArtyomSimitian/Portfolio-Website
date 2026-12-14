@@ -1,0 +1,32 @@
+# Baseline security headers for all responses
+/*
+  Content-Security-Policy: default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; manifest-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), browsing-topics=()
+  Cross-Origin-Opener-Policy: same-origin
+  Cross-Origin-Resource-Policy: same-origin
+
+# Allow built-in browser PDF viewers while preventing framing and search indexing
+/assets/*.pdf
+  Content-Security-Policy: default-src 'none'; object-src 'self'; style-src 'unsafe-inline'; frame-ancestors 'none'
+  X-Robots-Tag: noindex, noarchive
+
+# Lock down direct SVG document navigation
+/assets/*.svg
+  Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+
+# Allow social link cards and browser bookmark/tab fetchers to load preview & icon assets
+/assets/og-image.png
+  Cross-Origin-Resource-Policy: cross-origin
+
+/favicon.ico
+  Cross-Origin-Resource-Policy: cross-origin
+
+/assets/favicon*
+  Cross-Origin-Resource-Policy: cross-origin
+
+/assets/apple-touch-icon.png
+  Cross-Origin-Resource-Policy: cross-origin
