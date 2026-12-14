@@ -1,0 +1,12 @@
+{
+  "name": "Artyom Simitian, Software Engineer",
+  "short_name": "Artyom",
+  "start_url": "/",
+  "icons": [
+    { "src": "/assets/favicon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/assets/favicon-512.png", "sizes": "512x512", "type": "image/png" }
+  ],
+  "theme_color": "#e3e8f0",
+  "background_color": "#e3e8f0",
+  "display": "standalone"
+}
