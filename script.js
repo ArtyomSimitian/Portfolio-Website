@@ -279,6 +279,7 @@
         return;
       }
 
+      if (!Object.hasOwn(sorts, algo)) return;
       const gen = sorts[algo](a);
       let lastCompare = [];
       const step = () => {
@@ -308,13 +309,14 @@
         } else if (op.type === "placed") {
           tiles[a[op.i]].classList.add("is-placed");
         }
-        window.setTimeout(step, delays[algo]);
+        window.setTimeout(step, Object.hasOwn(delays, algo) ? delays[algo] : 80);
       };
       window.setTimeout(step, 700);
     };
 
     btns.forEach((b) =>
       b.addEventListener("click", () => {
+        if (!Object.hasOwn(sorts, b.dataset.algo)) return;
         btns.forEach((x) => x.classList.toggle("is-on", x === b));
         algo = b.dataset.algo;
         start();
@@ -331,7 +333,7 @@
   /* =====================================================================
      Demos. Each returns {start, stop}.
      ===================================================================== */
-  const demos = {};
+  const demos = Object.create(null);
 
   // --- Sorting bars (canvas) ------------------------------------------
   demos.bars = (root) => {
@@ -393,7 +395,7 @@
     const NS = "http://www.w3.org/2000/svg";
     const el = (tag, attrs, text) => {
       const e = document.createElementNS(NS, tag);
-      for (const k in attrs) e.setAttribute(k, attrs[k]);
+      for (const [k, v] of Object.entries(attrs)) e.setAttribute(k, v);
       if (text != null) e.textContent = text;
       return e;
     };
@@ -404,7 +406,7 @@
     const maxV = 480;
     const x = (h) => L + (h / 23) * pw;
     const y = (v) => T + ph - (v / maxV) * ph;
-    svg.innerHTML = "";
+    svg.replaceChildren();
     const g = el("g", {});
     svg.appendChild(g);
     // low-carbon windows (below 200)
@@ -504,10 +506,10 @@
     const isCut = (u, v) => S.has(u) !== S.has(v);
     const el = (tag, attrs) => {
       const e = document.createElementNS(NS, tag);
-      for (const k in attrs) e.setAttribute(k, attrs[k]);
+      for (const [k, v] of Object.entries(attrs)) e.setAttribute(k, v);
       return e;
     };
-    svg.innerHTML = "";
+    svg.replaceChildren();
     const g = el("g", {});
     svg.appendChild(g);
     const edgeEls = edges.map(([u, v, w]) => {
@@ -521,9 +523,8 @@
       g.appendChild(line); g.appendChild(label);
       return { line, label, cut: isCut(u, v), w };
     });
-    const nodeEls = {};
-    for (const id in nodes) {
-      const [x, y] = nodes[id];
+    const nodeEls = Object.create(null);
+    for (const [id, [x, y]] of Object.entries(nodes)) {
       const circ = el("circle", { cx: x, cy: y, r: 16, fill: C.ink, stroke: C.chalk, "stroke-width": 1.5 });
       const txt = el("text", {
         x, y: y + 5, fill: C.chalk, "font-size": 14, "text-anchor": "middle",
@@ -592,7 +593,7 @@
   // --- AI evaluation: keyword scoring -----------------------------------
   demos.audit = (root) => {
     const textEl = root.querySelector(".audit-text");
-    const rows = {};
+    const rows = Object.create(null);
     root.querySelectorAll(".audit-row").forEach((r) => (rows[r.dataset.key] = { bar: r.querySelector("i"), num: r.querySelector("b") }));
     const keys = {
       transparency: ["because", "my reasoning", "can't verify", "i'm not certain", "here's why"],
@@ -735,8 +736,9 @@
     instances.forEach((d) => d.stop());
     instances = new Map();
     roots.forEach((art) => {
-      const make = demos[art.dataset.demo];
-      if (make) instances.set(art, make(art));
+      const key = art.dataset.demo;
+      const make = Object.hasOwn(demos, key) ? demos[key] : null;
+      if (typeof make === "function") instances.set(art, make(art));
     });
     visible.forEach((art) => { const d = instances.get(art); if (d) d.start(); });
   };
@@ -777,7 +779,7 @@
     systemDark.addEventListener("change", () => {
       let saved = null;
       try { saved = localStorage.getItem("theme"); } catch (e) {}
-      if (!saved) { document.documentElement.removeAttribute("data-theme"); reflectTheme(); }
+      if (saved !== "dark" && saved !== "light") { document.documentElement.removeAttribute("data-theme"); reflectTheme(); }
     });
   }
 
