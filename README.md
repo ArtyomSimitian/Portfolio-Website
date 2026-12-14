@@ -15,7 +15,7 @@ or serve the folder with any static host.
 - `script.js`: the sorting-name hero (generator-based sorts), the six live project demos (canvas, SVG, DOM), active nav link
 - `assets/`: WebP images, favicon, résumé PDF
 
-Fonts: Manrope for display and body text, IBM Plex Mono for data labels, via Google Fonts.
+Fonts: Manrope for display and body text, IBM Plex Mono for data labels, self-hosted as WOFF2 under `assets/fonts/`.
 
 ## Updating content
 
@@ -29,8 +29,8 @@ Fonts: Manrope for display and body text, IBM Plex Mono for data labels, via Goo
 ## Local preview
 
 ```bash
-python3 -m http.server 8000
-# then open http://localhost:8000
+python3 -m http.server 8000 --bind 127.0.0.1
+# then open http://127.0.0.1:8000
 ```
 
 ## License
