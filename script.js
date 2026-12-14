@@ -440,7 +440,7 @@
     ];
     const laneY = T + ph + 34;
     const jobEls = jobs.map(([name, h0, dur], i) => {
-      const grp = el("g", { style: "transition: transform 1.1s cubic-bezier(.2,.9,.25,1)" });
+      const grp = el("g", { class: "gs-job" });
       const w = (dur / 23) * pw;
       grp.appendChild(el("rect", { x: x(h0), y: laneY + i * 14, width: w, height: 10, rx: 2, fill: C.coral }));
       grp.appendChild(el("text", { x: x(h0) + w + 6, y: laneY + i * 14 + 9, fill: C.chalk45, "font-size": 10, "font-family": "IBM Plex Mono, monospace" }, name));
