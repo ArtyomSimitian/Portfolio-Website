@@ -29,8 +29,8 @@ Fonts: Manrope for display and body text, IBM Plex Mono for data labels, self-ho
 ## Local preview
 
 ```bash
-python3 -m http.server 8000
-# then open http://localhost:8000
+python3 -m http.server 8000 --bind 127.0.0.1
+# then open http://127.0.0.1:8000
 ```
 
 ## License
