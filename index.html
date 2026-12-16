@@ -83,11 +83,12 @@
             <button type="button" class="algo" data-algo="selection">Selection</button>
             <button type="button" class="algo" data-algo="quick">Quick</button>
             <button type="button" class="algo" data-algo="merge">Merge</button>
+            <button type="button" class="algo" data-algo="heap">Heap</button>
           </div>
           <button type="button" class="shuffle" id="shuffle">Shuffle and sort again</button>
           <dl class="counters" aria-live="off">
             <div><dt>compares</dt><dd id="c-compares">0</dd></div>
-            <div><dt>swaps</dt><dd id="c-swaps">0</dd></div>
+            <div><dt id="c-swaps-label">swaps</dt><dd id="c-swaps">0</dd></div>
             <div><dt>status</dt><dd id="c-status">sorting</dd></div>
           </dl>
         </div>
@@ -119,10 +120,11 @@
             <p class="project-when">2026 · React, TypeScript, Vite</p>
             <h3>Sorting Visualizer</h3>
             <p>
-              Bubble, Insertion, Selection, Merge, and Quick sort driven by a generator-based
+              Bubble, Insertion, Selection, Merge, Quick, and Heap sort driven by a generator-based
               instrumentation layer that emits compare, swap, and overwrite events, so every run
-              is replayable, with seven switchable themes. High-frequency compares are coalesced
-              per animation frame to stay smooth at sub-10&nbsp;ms speeds.
+              is replayable, with seven switchable themes, a color legend, and live comparison and
+              swap counters. High-frequency compares are coalesced per animation frame to stay
+              smooth at sub-10&nbsp;ms speeds.
             </p>
             <p class="project-links">
               <a href="https://sortingvisualizer.com/" target="_blank" rel="noopener noreferrer">Open sortingvisualizer.com</a>
@@ -334,6 +336,6 @@
       <span>Built by hand with HTML, CSS, and JavaScript. No frameworks.</span>
     </footer>
 
-    <script src="script.js?v=10" defer></script>
+    <script src="script.js?v=11" defer></script>
   </body>
 </html>
