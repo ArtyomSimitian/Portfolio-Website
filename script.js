@@ -184,8 +184,37 @@
       }
       yield* rec(0, a.length - 1);
     },
+    *heap(a) {
+      const n = a.length;
+      function* siftDown(root, size) {
+        while (true) {
+          const left = 2 * root + 1;
+          if (left >= size) return;
+          let largest = root;
+          yield { type: "compare", i: largest, j: left };
+          if (a[left] > a[largest]) largest = left;
+          const right = left + 1;
+          if (right < size) {
+            yield { type: "compare", i: largest, j: right };
+            if (a[right] > a[largest]) largest = right;
+          }
+          if (largest === root) return;
+          [a[root], a[largest]] = [a[largest], a[root]];
+          yield { type: "swap", i: root, j: largest };
+          root = largest;
+        }
+      }
+      for (let i = (n >> 1) - 1; i >= 0; i--) yield* siftDown(i, n);
+      for (let end = n - 1; end > 0; end--) {
+        [a[0], a[end]] = [a[end], a[0]];
+        yield { type: "swap", i: 0, j: end };
+        yield { type: "placed", i: end };
+        yield* siftDown(0, end);
+      }
+      if (n > 0) yield { type: "placed", i: 0 };
+    },
   };
-  const delays = { bubble: 34, insertion: 40, selection: 38, quick: 65, merge: 60 };
+  const delays = { bubble: 34, insertion: 40, selection: 38, quick: 65, merge: 60, heap: 55 };
 
   /* =====================================================================
      HERO: the name sorts itself
@@ -227,6 +256,7 @@
     window.addEventListener("resize", fit);
 
     const elCompares = document.getElementById("c-compares");
+    const elSwapsLabel = document.getElementById("c-swaps-label");
     const elSwaps = document.getElementById("c-swaps");
     const elStatus = document.getElementById("c-status");
     const btns = Array.from(document.querySelectorAll(".algo"));
@@ -269,6 +299,7 @@
       tiles.forEach((t) => (t.className = "tile"));
       render(a);
       let compares = 0, swaps = 0;
+      if (elSwapsLabel) elSwapsLabel.textContent = algo === "merge" ? "writes" : "swaps";
       elCompares.textContent = "0";
       elSwaps.textContent = "0";
       elStatus.textContent = "sorting";
