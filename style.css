@@ -1221,11 +1221,6 @@ p {
   height: 16px;
 }
 
-.ico-start-a { fill: #e03c31; }
-.ico-start-b { fill: #2ea043; }
-.ico-start-c { fill: #2f6fe0; }
-.ico-start-d { fill: #f2c12e; }
-
 .start:active {
   border-color: var(--lo-2) var(--hi) var(--hi) var(--lo-2);
 }
