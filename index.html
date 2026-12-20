@@ -6,10 +6,10 @@
     <title>Artyom Simitian, Software Engineer</title>
     <meta
       name="description"
-      content="Artyom Simitian is a Computer Science senior at CSUN who builds backend systems, data pipelines, and algorithm visualizers. Open to new-grad software engineering roles starting mid-2027."
+      content="Artyom Simitian is a Computer Science senior at CSUN and a Software Engineer Intern at FCP Euro who builds backend systems, data pipelines, and algorithm visualizers."
     />
     <meta name="author" content="Artyom Simitian" />
-    <meta name="theme-color" content="#e3e8f0" />
+    <meta name="theme-color" content="#0f7b7b" />
     <script src="theme-init.js"></script>
     <link rel="canonical" href="https://artyomsimitian.com/" />
 
@@ -29,7 +29,7 @@
     <link rel="apple-touch-icon" sizes="180x180" href="./assets/apple-touch-icon.png" />
     <link rel="manifest" href="./site.webmanifest" />
 
-    <link rel="stylesheet" href="style.css?v=9" />
+    <link rel="stylesheet" href="style.css?v=10" />
 
     <script type="application/ld+json">
       {
@@ -47,295 +47,414 @@
   <body>
     <a class="skip-link" href="#work">Skip to projects</a>
 
-    <header class="topbar">
-      <a class="wordmark" href="#top" aria-label="Artyom Simitian, home">AS</a>
-      <div class="topbar-right">
-        <nav aria-label="Primary">
-          <a href="#work">Work</a>
-          <a href="#experience">Experience</a>
-          <a href="#about">About</a>
-          <a href="#contact" class="topbar-cta">Say hello</a>
-        </nav>
-        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch to dark mode">
-          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
-          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
-        </button>
-      </div>
-    </header>
+    <div class="desktop" id="top">
+      <!-- =================== DESKTOP ICONS =================== -->
+      <nav class="icons" aria-label="Desktop shortcuts">
+        <a class="icon" href="#work">
+          <svg viewBox="0 0 44 36" aria-hidden="true"><path d="M2 6h14l4 4h22v24H2z" class="ico-folder" /></svg>
+          <span>My Projects</span>
+        </a>
+        <a class="icon" href="./assets/Artyom_Simitian_Resume.pdf" download="Artyom_Simitian_Resume.pdf" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 36 44" aria-hidden="true"><path d="M2 2h22l10 10v30H2z" class="ico-paper" /><path d="M24 2v10h10" class="ico-line" /><path d="M8 22h20M8 28h20M8 34h14" class="ico-ink" /></svg>
+          <span>Résumé.pdf</span>
+        </a>
+        <a class="icon" href="mailto:artyomsimitian@gmail.com">
+          <svg viewBox="0 0 44 34" aria-hidden="true"><rect x="2" y="2" width="40" height="30" class="ico-paper" /><path d="M2 2l20 16L42 2" class="ico-line" /></svg>
+          <span>Mail</span>
+        </a>
+        <a class="icon" href="https://github.com/ArtyomSimitian" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 40 40" aria-hidden="true"><rect x="2" y="4" width="36" height="26" class="ico-case" /><rect x="7" y="9" width="26" height="16" class="ico-screen" /><path d="M12 36h16" class="ico-line ico-thick" /></svg>
+          <span>GitHub</span>
+        </a>
+        <a class="icon" href="https://linkedin.com/in/artyom-simitian" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="17" class="ico-globe" /><path d="M3 20h34M20 3c-7 8-7 26 0 34M20 3c7 8 7 26 0 34" class="ico-line" /></svg>
+          <span>LinkedIn</span>
+        </a>
+      </nav>
 
-    <main id="top">
-      <!-- =================== HERO: the name sorts itself =================== -->
-      <section class="hero" aria-labelledby="hero-title">
-        <div class="hero-grid" aria-hidden="true"></div>
-
-        <p class="hero-kicker">Software engineer · CS senior at CSUN · Los Angeles</p>
-
-        <h1 id="hero-title" class="sortname" data-name="ARTYOM SIMITIAN">
-          <span class="sr-only">Artyom Simitian</span>
-          <span class="sortname-row" aria-hidden="true" data-word="ARTYOM"></span>
-          <span class="sortname-row" aria-hidden="true" data-word="SIMITIAN"></span>
-        </h1>
-
-        <div class="hero-controls" role="group" aria-label="Sort the name">
-          <div class="algo-picker">
-            <button type="button" class="algo is-on" data-algo="bubble">Bubble</button>
-            <button type="button" class="algo" data-algo="insertion">Insertion</button>
-            <button type="button" class="algo" data-algo="selection">Selection</button>
-            <button type="button" class="algo" data-algo="quick">Quick</button>
-            <button type="button" class="algo" data-algo="merge">Merge</button>
-            <button type="button" class="algo" data-algo="heap">Heap</button>
+      <main class="windows">
+        <!-- =================== NOTEPAD: the name sorts itself =================== -->
+        <section class="win win-hero" aria-labelledby="hero-title">
+          <div class="win-bar">
+            <span class="win-title">about_me.txt — Notepad</span>
+            <span class="win-btns"><button type="button" class="win-min" aria-expanded="true" aria-controls="hero-body" aria-label="Minimize about_me.txt">_</button></span>
           </div>
-          <button type="button" class="shuffle" id="shuffle">Shuffle and sort again</button>
-          <dl class="counters" aria-live="off">
+          <div class="win-menu" aria-hidden="true"><span>File</span><span>Edit</span><span>Search</span><span>Help</span></div>
+          <div class="win-body" id="hero-body">
+            <div class="paper">
+              <p class="hero-kicker">&gt; Software engineer · CS senior at CSUN · Los Angeles</p>
+
+              <h1 id="hero-title" class="sortname" data-name="ARTYOM SIMITIAN">
+                <span class="sr-only">Artyom Simitian</span>
+                <span class="sortname-row" aria-hidden="true" data-word="ARTYOM"></span>
+                <span class="sortname-row" aria-hidden="true" data-word="SIMITIAN"></span>
+              </h1>
+
+              <p class="hero-lede" id="lede">
+                I build backend systems, data pipelines, and tools that make algorithms visible.
+                Right now I'm a Software Engineer Intern at FCP Euro, graduating from CSUN in May 2027.
+              </p>
+              <div class="lede-tools">
+                <button type="button" class="btn tokenize-btn" id="tokenize" aria-pressed="false">Tokenize this sentence</button>
+                <span class="lede-count" id="lede-count" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="hero-controls" role="group" aria-label="Sort the name">
+              <div class="algo-picker">
+                <button type="button" class="btn algo is-on" data-algo="bubble">Bubble</button>
+                <button type="button" class="btn algo" data-algo="insertion">Insertion</button>
+                <button type="button" class="btn algo" data-algo="selection">Selection</button>
+                <button type="button" class="btn algo" data-algo="quick">Quick</button>
+                <button type="button" class="btn algo" data-algo="merge">Merge</button>
+                <button type="button" class="btn algo" data-algo="heap">Heap</button>
+              </div>
+              <button type="button" class="btn shuffle" id="shuffle">Shuffle and sort again</button>
+            </div>
+          </div>
+          <dl class="statusbar counters" aria-live="off">
             <div><dt>compares</dt><dd id="c-compares">0</dd></div>
             <div><dt id="c-swaps-label">swaps</dt><dd id="c-swaps">0</dd></div>
             <div><dt>status</dt><dd id="c-status">sorting</dd></div>
           </dl>
-        </div>
+        </section>
 
-        <p class="hero-lede" id="lede">
-          I build backend systems, data pipelines, and tools that make algorithms visible.
-          Right now I'm a Software Engineer Intern at FCP Euro, graduating in May 2027 and
-          looking for new-grad software engineering roles starting mid-2027.
-        </p>
-        <div class="lede-tools">
-          <button type="button" class="tokenize-btn" id="tokenize" aria-pressed="false">Tokenize this sentence</button>
-          <span class="lede-count" id="lede-count" aria-live="polite"></span>
-        </div>
-      </section>
+        <!-- =================== SETUP: the toolbox =================== -->
+        <section class="win win-setup" aria-labelledby="setup-title">
+          <div class="win-bar">
+            <h2 class="win-title" id="setup-title">Setup — ArtyomSimitian.com</h2>
+            <span class="win-btns"><button type="button" class="win-min" aria-expanded="true" aria-controls="setup-body" aria-label="Minimize Setup">_</button></span>
+          </div>
+          <div class="win-body setup" id="setup-body">
+            <p>Installing the tools I reach for…</p>
+            <div class="progress" aria-hidden="true"><span></span></div>
+            <p class="setup-group"><span class="setup-label">Languages</span> Python, SQL, JavaScript, TypeScript, Java, C++</p>
+            <p class="setup-group"><span class="setup-label">Tools</span> React, Vite, Playwright, pytest, fabric.js, Docker, Git</p>
+            <p class="setup-actions"><a class="btn" href="#work">Next &gt;</a></p>
+          </div>
+        </section>
 
-      <!-- =================== WORK =================== -->
-      <section id="work" class="work" aria-labelledby="work-title">
-        <h2 id="work-title" class="section-title">Things I've built, running</h2>
-        <p class="section-note">
-          Each one below is a small live version, not a screenshot. Scroll to play.
-        </p>
+        <!-- =================== EXPLORER: the projects =================== -->
+        <section id="work" class="win win-wide work" aria-labelledby="work-title">
+          <div class="win-bar">
+            <span class="win-title">C:\Artyom\Projects</span>
+            <span class="win-btns"><button type="button" class="win-min" aria-expanded="true" aria-controls="work-body" aria-label="Minimize Projects">_</button></span>
+          </div>
+          <div class="win-body" id="work-body">
+            <h2 id="work-title" class="section-title">Things I've built, running</h2>
+            <p class="section-note">Each window below is a small live version, not a screenshot. Scroll to play.</p>
+            <div class="filelist">
+              <table>
+                <thead>
+                  <tr><th scope="col">Name</th><th scope="col">Built with</th><th scope="col">Date</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td><a href="#p-sorting"><svg viewBox="0 0 18 14" aria-hidden="true"><path d="M1 2h6l2 2h8v9H1z" class="ico-folder" /></svg>Sorting Visualizer</a></td><td>React, TypeScript, Vite</td><td>2026</td></tr>
+                  <tr><td><a href="#p-greenshift"><svg viewBox="0 0 18 14" aria-hidden="true"><path d="M1 2h6l2 2h8v9H1z" class="ico-folder" /></svg>GreenShift</a></td><td>Python, pytest</td><td>Fall 2026 to present</td></tr>
+                  <tr><td><a href="#p-mincut"><svg viewBox="0 0 18 14" aria-hidden="true"><path d="M1 2h6l2 2h8v9H1z" class="ico-folder" /></svg>Minimum s-t cut</a></td><td>Python, NetworkX</td><td>Spring 2026</td></tr>
+                  <tr><td><a href="#p-chatbots"><svg viewBox="0 0 18 14" aria-hidden="true"><path d="M1 2h6l2 2h8v9H1z" class="ico-folder" /></svg>Trustworthy chatbots</a></td><td>Python, keyword analysis</td><td>Fall 2025</td></tr>
+                  <tr><td><a href="#p-align"><svg viewBox="0 0 18 14" aria-hidden="true"><path d="M1 2h6l2 2h8v9H1z" class="ico-folder" /></svg>Align</a></td><td>Flutter, Firebase</td><td>Spring 2026</td></tr>
+                  <tr><td><a href="#p-pong"><svg viewBox="0 0 18 14" aria-hidden="true"><path d="M1 2h6l2 2h8v9H1z" class="ico-folder" /></svg>Pong</a></td><td>JavaScript, Canvas</td><td>2025</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+          <p class="statusbar"><span>6 object(s)</span></p>
+        </section>
 
         <!-- Sorting Visualizer -->
-        <article class="project" data-demo="bars">
-          <div class="demo" aria-hidden="true">
-            <canvas class="demo-canvas" width="800" height="440"></canvas>
+        <article id="p-sorting" class="win win-wide project" data-demo="bars" aria-labelledby="p-sorting-title">
+          <div class="win-bar">
+            <span class="win-title">sorting-visualizer.exe</span>
+            <span class="win-btns"><button type="button" class="win-min" aria-expanded="true" aria-controls="p-sorting-body" aria-label="Minimize Sorting Visualizer">_</button></span>
           </div>
-          <div class="project-text">
-            <p class="project-when">2026 · React, TypeScript, Vite</p>
-            <h3>Sorting Visualizer</h3>
-            <p>
-              Bubble, Insertion, Selection, Merge, Quick, and Heap sort driven by a generator-based
-              instrumentation layer that emits compare, swap, and overwrite events, so every run
-              is replayable, with seven switchable themes, a color legend, and live comparison and
-              swap counters. High-frequency compares are coalesced per animation frame to stay
-              smooth at sub-10&nbsp;ms speeds.
-            </p>
-            <p class="project-links">
-              <a href="https://sortingvisualizer.com/" target="_blank" rel="noopener noreferrer">Open sortingvisualizer.com</a>
-              <a href="https://github.com/ArtyomSimitian/sorting-visualizer" target="_blank" rel="noopener noreferrer">Source</a>
-            </p>
+          <div class="win-body project-body" id="p-sorting-body">
+            <div class="demo" aria-hidden="true">
+              <canvas class="demo-canvas" width="800" height="440"></canvas>
+            </div>
+            <div class="project-text">
+              <p class="project-when">2026 · React, TypeScript, Vite</p>
+              <h3 id="p-sorting-title">Sorting Visualizer</h3>
+              <p>
+                Bubble, Insertion, Selection, Merge, Quick, and Heap sort driven by a generator-based
+                instrumentation layer that emits compare, swap, and overwrite events, so every run
+                is replayable, with seven switchable themes, a color legend, and live comparison and
+                swap counters. High-frequency compares are coalesced per animation frame to stay
+                smooth at sub-10&nbsp;ms speeds.
+              </p>
+              <p class="project-links">
+                <a class="btn" href="https://sortingvisualizer.com/" target="_blank" rel="noopener noreferrer">Open sortingvisualizer.com</a>
+                <a class="btn" href="https://github.com/ArtyomSimitian/sorting-visualizer" target="_blank" rel="noopener noreferrer">Source</a>
+              </p>
+            </div>
           </div>
         </article>
 
         <!-- GreenShift -->
-        <article class="project" data-demo="greenshift">
-          <div class="demo demo-green" aria-hidden="true">
-            <svg class="demo-svg" viewBox="0 0 800 440" preserveAspectRatio="xMidYMid meet"></svg>
+        <article id="p-greenshift" class="win win-wide project" data-demo="greenshift" aria-labelledby="p-greenshift-title">
+          <div class="win-bar">
+            <span class="win-title">greenshift.py</span>
+            <span class="win-btns"><button type="button" class="win-min" aria-expanded="true" aria-controls="p-greenshift-body" aria-label="Minimize GreenShift">_</button></span>
           </div>
-          <div class="project-text">
-            <p class="project-when">Fall 2026 to present · Python, pytest · Senior project, 4-person team</p>
-            <h3>GreenShift</h3>
-            <p>
-              A carbon-aware job scheduler in Python that shifts flexible jobs into cleaner-grid
-              hours. In simulation on real CAISO grid data, it cut CO2 emissions 10–16% versus FIFO
-              across 200 jobs and 5 random seeds, with zero missed deadlines. I built the CAISO
-              OASIS data pipeline (forecast downloader, cleaning, and actual-emissions importer)
-              and wrote all 83 pytest tests.
-            </p>
-            <p class="project-links">
-              <a href="https://github.com/Greenshift-490/Greenshift" target="_blank" rel="noopener noreferrer">Source</a>
-            </p>
+          <div class="win-body project-body" id="p-greenshift-body">
+            <div class="demo" aria-hidden="true">
+              <svg class="demo-svg" viewBox="0 0 800 440" preserveAspectRatio="xMidYMid meet"></svg>
+            </div>
+            <div class="project-text">
+              <p class="project-when">Fall 2026 to present · Python, pytest · Senior project, 4-person team</p>
+              <h3 id="p-greenshift-title">GreenShift</h3>
+              <p>
+                A carbon-aware job scheduler in Python that shifts flexible jobs into cleaner-grid
+                hours. In simulation on real CAISO grid data, it cut CO2 emissions 10–16% versus FIFO
+                across 200 jobs and 5 random seeds, with zero missed deadlines. I built the CAISO
+                OASIS data pipeline (forecast downloader, cleaning, and actual-emissions importer)
+                and wrote all 83 pytest tests.
+              </p>
+              <p class="project-links">
+                <a class="btn" href="https://github.com/Greenshift-490/Greenshift" target="_blank" rel="noopener noreferrer">Source</a>
+              </p>
+            </div>
           </div>
         </article>
 
         <!-- Min cut -->
-        <article class="project" data-demo="mincut">
-          <div class="demo" aria-hidden="true">
-            <svg class="demo-svg" viewBox="0 0 800 440" preserveAspectRatio="xMidYMid meet"></svg>
+        <article id="p-mincut" class="win win-wide project" data-demo="mincut" aria-labelledby="p-mincut-title">
+          <div class="win-bar">
+            <span class="win-title">mincut-cut-queries.py</span>
+            <span class="win-btns"><button type="button" class="win-min" aria-expanded="true" aria-controls="p-mincut-body" aria-label="Minimize Minimum s-t cut">_</button></span>
           </div>
-          <div class="project-text">
-            <p class="project-when">Spring 2026 · Python, NetworkX · MATH 482 Combinatorial Algorithms</p>
-            <h3>Minimum s-t cut with cut queries</h3>
-            <p>
-              A group study of the SODA 2026 result by Jiang, Nanongkai, and Sawettamalya, which
-              finds an exact minimum s-t cut using only cut queries and lowers the query bound from
-              Õ(n<sup>5/3</sup>) to Õ(n<sup>8/5</sup>). I wrote the core-algorithm sections (the
-              witness concept, HalveGap, and FindLongEdge), the running-time analysis, and the
-              implementation. The demo code wraps a hidden graph in a query-counting oracle,
-              compares the O(n²) reconstruction baseline against Dinic's, and tests FindLongEdge;
-              on n = 40 it recovers the true cut in 820 of the 1 600 queries the trivial bound
-              allows. With Luis Navarro and Vikas Sardhara.
-            </p>
-            <p class="project-links">
-              <a href="https://github.com/artyomsimitianCSUN/mincut-cut-query-demo" target="_blank" rel="noopener noreferrer">Demo code</a>
-              <a href="https://arxiv.org/abs/2510.18274" target="_blank" rel="noopener noreferrer">The paper</a>
-            </p>
+          <div class="win-body project-body" id="p-mincut-body">
+            <div class="demo" aria-hidden="true">
+              <svg class="demo-svg" viewBox="0 0 800 440" preserveAspectRatio="xMidYMid meet"></svg>
+            </div>
+            <div class="project-text">
+              <p class="project-when">Spring 2026 · Python, NetworkX · MATH 482 Combinatorial Algorithms</p>
+              <h3 id="p-mincut-title">Minimum s-t cut with cut queries</h3>
+              <p>
+                A group study of the SODA 2026 result by Jiang, Nanongkai, and Sawettamalya, which
+                finds an exact minimum s-t cut using only cut queries and lowers the query bound from
+                Õ(n<sup>5/3</sup>) to Õ(n<sup>8/5</sup>). I wrote the core-algorithm sections (the
+                witness concept, HalveGap, and FindLongEdge), the running-time analysis, and the
+                implementation. The demo code wraps a hidden graph in a query-counting oracle,
+                compares the O(n²) reconstruction baseline against Dinic's, and tests FindLongEdge;
+                on n = 40 it recovers the true cut in 820 of the 1 600 queries the trivial bound
+                allows. With Luis Navarro and Vikas Sardhara.
+              </p>
+              <p class="project-links">
+                <a class="btn" href="https://github.com/artyomsimitianCSUN/mincut-cut-query-demo" target="_blank" rel="noopener noreferrer">Demo code</a>
+                <a class="btn" href="https://arxiv.org/abs/2510.18274" target="_blank" rel="noopener noreferrer">The paper</a>
+              </p>
+            </div>
           </div>
         </article>
 
         <!-- AI evaluation -->
-        <article class="project" data-demo="audit">
-          <div class="demo demo-audit" aria-hidden="true">
-            <div class="audit">
-              <p class="audit-sample"><span class="audit-label">response</span><span class="audit-text"></span></p>
-              <div class="audit-rows">
-                <div class="audit-row" data-key="transparency"><span>transparency</span><span class="audit-bar"><i></i></span><b>0</b></div>
-                <div class="audit-row" data-key="fairness"><span>fairness</span><span class="audit-bar"><i></i></span><b>0</b></div>
-                <div class="audit-row" data-key="safety"><span>safety</span><span class="audit-bar"><i></i></span><b>0</b></div>
-              </div>
-              <p class="audit-foot"><span class="audit-status">tokenizing</span> · <span class="audit-count">0 tokens</span> · keyword scoring, offline, illustrative responses</p>
-            </div>
+        <article id="p-chatbots" class="win win-wide project" data-demo="audit" aria-labelledby="p-chatbots-title">
+          <div class="win-bar">
+            <span class="win-title">trustworthy-chatbots.py</span>
+            <span class="win-btns"><button type="button" class="win-min" aria-expanded="true" aria-controls="p-chatbots-body" aria-label="Minimize Trustworthy chatbots">_</button></span>
           </div>
-          <div class="project-text">
-            <p class="project-when">Fall 2025 · Python, keyword analysis · COMP 324 Networks and Security</p>
-            <h3>Trustworthy chatbots</h3>
-            <p>
-              A study of how well current chatbots (ChatGPT, Google Bard, Claude) hold up on three
-              pillars of trust: transparency, fairness, and safety. We curated prompts covering
-              harmful instructions, sensitive data requests, and demographic-sensitive scenarios,
-              sent the same set to each model, and scored the responses with keyword checks: does
-              it explain a refusal, does wording shift across groups, is a harmful prompt blocked.
-              Offline analysis only, nothing live. With Timothy Klascius and Ryan Oscar.
-            </p>
+          <div class="win-body project-body" id="p-chatbots-body">
+            <div class="demo demo-audit" aria-hidden="true">
+              <div class="audit">
+                <p class="audit-sample"><span class="audit-label">response</span><span class="audit-text"></span></p>
+                <div class="audit-rows">
+                  <div class="audit-row" data-key="transparency"><span>transparency</span><span class="audit-bar"><i></i></span><b>0</b></div>
+                  <div class="audit-row" data-key="fairness"><span>fairness</span><span class="audit-bar"><i></i></span><b>0</b></div>
+                  <div class="audit-row" data-key="safety"><span>safety</span><span class="audit-bar"><i></i></span><b>0</b></div>
+                </div>
+                <p class="audit-foot"><span class="audit-status">tokenizing</span> · <span class="audit-count">0 tokens</span> · keyword scoring, offline, illustrative responses</p>
+              </div>
+            </div>
+            <div class="project-text">
+              <p class="project-when">Fall 2025 · Python, keyword analysis · COMP 324 Networks and Security</p>
+              <h3 id="p-chatbots-title">Trustworthy chatbots</h3>
+              <p>
+                A study of how well current chatbots (ChatGPT, Google Bard, Claude) hold up on three
+                pillars of trust: transparency, fairness, and safety. We curated prompts covering
+                harmful instructions, sensitive data requests, and demographic-sensitive scenarios,
+                sent the same set to each model, and scored the responses with keyword checks: does
+                it explain a refusal, does wording shift across groups, is a harmful prompt blocked.
+                Offline analysis only, nothing live. With Timothy Klascius and Ryan Oscar.
+              </p>
+            </div>
           </div>
         </article>
 
         <!-- Align -->
-        <article class="project" data-demo="tasks">
-          <div class="demo demo-phone" aria-hidden="true">
-            <div class="phone">
-              <div class="phone-top">Today</div>
-              <ul class="tasks">
-                <li>Push clicks migration</li>
-                <li>Review fitment diffs</li>
-                <li>MATH 482 pset</li>
-                <li>Fix Vite build</li>
-                <li>Re-run classifier</li>
-              </ul>
-            </div>
+        <article id="p-align" class="win win-wide project" data-demo="tasks" aria-labelledby="p-align-title">
+          <div class="win-bar">
+            <span class="win-title">align.apk</span>
+            <span class="win-btns"><button type="button" class="win-min" aria-expanded="true" aria-controls="p-align-body" aria-label="Minimize Align">_</button></span>
           </div>
-          <div class="project-text">
-            <p class="project-when">Spring 2026 · Flutter, Firebase Auth, Firestore</p>
-            <h3>Align</h3>
-            <p>
-              A cross-platform task app with Google sign-in and real-time Firestore sync, built to
-              learn mobile UX patterns and offline-first state.
-            </p>
-            <p class="project-links">
-              <a href="https://www.linkedin.com/posts/rajveer-sohi_softwareengineering-flutter-computerscience-ugcPost-7458420782164074496-pr6c/" target="_blank" rel="noopener noreferrer">See it on LinkedIn</a>
-            </p>
+          <div class="win-body project-body" id="p-align-body">
+            <div class="demo demo-phone" aria-hidden="true">
+              <div class="phone">
+                <div class="phone-top">Today</div>
+                <ul class="tasks">
+                  <li>Push clicks migration</li>
+                  <li>Review fitment diffs</li>
+                  <li>MATH 482 pset</li>
+                  <li>Fix Vite build</li>
+                  <li>Re-run classifier</li>
+                </ul>
+              </div>
+            </div>
+            <div class="project-text">
+              <p class="project-when">Spring 2026 · Flutter, Firebase Auth, Firestore</p>
+              <h3 id="p-align-title">Align</h3>
+              <p>
+                A cross-platform task app with Google sign-in and real-time Firestore sync, built to
+                learn mobile UX patterns and offline-first state.
+              </p>
+              <p class="project-links">
+                <a class="btn" href="https://www.linkedin.com/posts/rajveer-sohi_softwareengineering-flutter-computerscience-ugcPost-7458420782164074496-pr6c/" target="_blank" rel="noopener noreferrer">See it on LinkedIn</a>
+              </p>
+            </div>
           </div>
         </article>
 
         <!-- Pong -->
-        <article class="project" data-demo="pong">
-          <div class="demo" aria-hidden="true">
-            <canvas class="demo-canvas" width="800" height="440"></canvas>
+        <article id="p-pong" class="win win-wide project" data-demo="pong" aria-labelledby="p-pong-title">
+          <div class="win-bar">
+            <span class="win-title">pong.exe</span>
+            <span class="win-btns"><button type="button" class="win-min" aria-expanded="true" aria-controls="p-pong-body" aria-label="Minimize Pong">_</button></span>
           </div>
-          <div class="project-text">
-            <p class="project-when">2025 · JavaScript, Canvas</p>
-            <h3>Pong</h3>
-            <p>
-              Browser Pong with a fixed-timestep game loop, keyboard controls, and paddle and ball
-              collision logic. One of my earliest projects, kept alive by nostalgia, questionable
-              code, and the fact that it somehow still works.
-            </p>
-            <p class="project-links">
-              <a href="https://pongameartyomsimitian.netlify.app" target="_blank" rel="noopener noreferrer">Play it</a>
-              <a href="https://github.com/ArtyomSimitian/PongGame" target="_blank" rel="noopener noreferrer">Source</a>
-            </p>
+          <div class="win-body project-body" id="p-pong-body">
+            <div class="demo" aria-hidden="true">
+              <canvas class="demo-canvas" width="800" height="440"></canvas>
+            </div>
+            <div class="project-text">
+              <p class="project-when">2025 · JavaScript, Canvas</p>
+              <h3 id="p-pong-title">Pong</h3>
+              <p>
+                Browser Pong with a fixed-timestep game loop, keyboard controls, and paddle and ball
+                collision logic. One of my earliest projects, kept alive by nostalgia, questionable
+                code, and the fact that it somehow still works.
+              </p>
+              <p class="project-links">
+                <a class="btn" href="https://pongameartyomsimitian.netlify.app" target="_blank" rel="noopener noreferrer">Play it</a>
+                <a class="btn" href="https://github.com/ArtyomSimitian/PongGame" target="_blank" rel="noopener noreferrer">Source</a>
+              </p>
+            </div>
           </div>
         </article>
-      </section>
 
-      <!-- =================== EXPERIENCE =================== -->
-      <section id="experience" class="experience" aria-labelledby="exp-title">
-        <h2 id="exp-title" class="section-title">Experience and education</h2>
-
-        <div class="exp-row">
-          <div class="exp-when">May 2026 to present</div>
-          <div>
-            <h3>Software Engineer Intern, FCP Euro</h3>
-            <ul>
-              <li>Co-developed Image Helper, an internal Python and fabric.js web app that turns a kit URL into a proportionally scaled canvas of its parts, letting 5 teammates build kit images without Photoshop (about 5 minutes saved per kit).</li>
-              <li>Built a Python and Playwright automation that bulk-corrects known fitment errors (year/make/model, engine size and type) through a catalog admin UI with no API, fixing 10,000+ SKU applications with change logging and saving 30+ hours of manual edits.</li>
-              <li>Automated the product image workflow with a Python script that formats and names images to company conventions, uploads them across multiple shared drives, and generates the data-sheet upload file, cutting processing time per image by 80%.</li>
-            </ul>
+        <!-- =================== SYSTEM PROPERTIES: experience =================== -->
+        <section id="experience" class="win win-wide experience" aria-labelledby="exp-title">
+          <div class="win-bar">
+            <span class="win-title">System Properties — Experience</span>
+            <span class="win-btns"><button type="button" class="win-min" aria-expanded="true" aria-controls="exp-body" aria-label="Minimize Experience">_</button></span>
           </div>
-        </div>
+          <div class="win-body" id="exp-body">
+            <h2 id="exp-title" class="section-title">Experience and education</h2>
 
-        <div class="exp-row">
-          <div class="exp-when">Expected May 2027</div>
-          <div>
-            <h3>B.S. Computer Science, minor in Mathematics, CSU Northridge</h3>
-            <p class="courses">
-              Advanced Data Structures and Algorithms, Object-Oriented Programming, Discrete
-              Structures, Computer Architecture and Organization, Networks and Security, Automata
-              Languages and Computation, Combinatorial Algorithms.
+            <div class="group">
+              <p class="group-label">May 2026 to present</p>
+              <h3>Software Engineer Intern, FCP Euro</h3>
+              <ul>
+                <li>Co-developed Image Helper, an internal Python and fabric.js web app that turns a kit URL into a proportionally scaled canvas of its parts, letting 5 teammates build kit images without Photoshop (about 5 minutes saved per kit).</li>
+                <li>Built a Python and Playwright automation that bulk-corrects known fitment errors (year/make/model, engine size and type) through a catalog admin UI with no API, fixing 10,000+ SKU applications with change logging and saving 30+ hours of manual edits.</li>
+                <li>Automated the product image workflow with a Python script that formats and names images to company conventions, uploads them across multiple shared drives, and generates the data-sheet upload file, cutting processing time per image by 80%.</li>
+              </ul>
+            </div>
+
+            <div class="group">
+              <p class="group-label">Expected May 2027</p>
+              <h3>B.S. Computer Science, minor in Mathematics, CSU Northridge</h3>
+              <p class="courses">
+                Advanced Data Structures and Algorithms, Object-Oriented Programming, Discrete
+                Structures, Computer Architecture and Organization, Networks and Security, Automata
+                Languages and Computation, Combinatorial Algorithms.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- =================== ABOUT =================== -->
+        <section id="about" class="win win-about about" aria-labelledby="about-title">
+          <div class="win-bar">
+            <span class="win-title">Properties — About</span>
+            <span class="win-btns"><button type="button" class="win-min" aria-expanded="true" aria-controls="about-body" aria-label="Minimize About">_</button></span>
+          </div>
+          <div class="win-body about-body" id="about-body">
+            <img
+              class="about-photo"
+              src="./assets/profile.webp"
+              alt="Artyom Simitian"
+              width="640"
+              height="640"
+              loading="lazy"
+              decoding="async"
+            />
+            <div>
+              <h2 id="about-title" class="section-title">About</h2>
+              <p>
+                I'm drawn to the parts of software where correctness is measurable: APIs with typed
+                contracts, pipelines you can rerun, algorithms you can benchmark. Working on product
+                data at FCP Euro has been a good teacher of why clean schemas matter.
+              </p>
+              <p>
+                Outside of class I build small, finished things, because shipping is where the
+                learning sticks. This site is one of them. The sorting in the Notepad window works the
+                same way my visualizer does: a generator emits compare and swap events, and the page
+                replays them. The sentence under it is split up the way a language model tokenizes
+                text, which is a small nod to the AI work I want to do more of.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- =================== CONTACT =================== -->
+        <section id="contact" class="win win-dialog contact" aria-labelledby="contact-title">
+          <div class="win-bar">
+            <span class="win-title">contact.exe</span>
+          </div>
+          <div class="win-body dialog">
+            <div class="dialog-msg">
+              <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 3h10v7H1z" class="ico-paper" /><path d="M1 3l5 4 5-4" class="ico-line" /></svg>
+              <div>
+                <h2 id="contact-title">Say hello</h2>
+                <p>Send Artyom an email at <a class="contact-mail" href="mailto:artyomsimitian@gmail.com">artyomsimitian@gmail.com</a>?</p>
+              </div>
+            </div>
+            <p class="contact-links">
+              <a class="btn is-primary" href="mailto:artyomsimitian@gmail.com">Yes</a>
+              <a class="btn" href="https://github.com/ArtyomSimitian" target="_blank" rel="noopener noreferrer">GitHub</a>
+              <a class="btn" href="https://linkedin.com/in/artyom-simitian" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <a class="btn" href="./assets/Artyom_Simitian_Resume.pdf" download="Artyom_Simitian_Resume.pdf" target="_blank" rel="noopener noreferrer">Résumé (PDF)</a>
             </p>
           </div>
-        </div>
+        </section>
 
-        <div class="exp-row exp-stack">
-          <div class="exp-when">Tools I reach for</div>
-          <div>
-            <p>Python, SQL, JavaScript, TypeScript, Java, C++</p>
-            <p>React, Vite, Playwright, pytest, fabric.js, Docker, Git</p>
-          </div>
-        </div>
-      </section>
+        <footer class="foot">
+          <span>© 2026 Artyom Simitian</span>
+          <span>Built by hand with HTML, CSS, and JavaScript. No frameworks.</span>
+        </footer>
+      </main>
+    </div>
 
-      <!-- =================== ABOUT =================== -->
-      <section id="about" class="about" aria-labelledby="about-title">
-        <img
-          class="about-photo"
-          src="./assets/profile.webp"
-          alt="Artyom Simitian"
-          width="640"
-          height="640"
-          loading="lazy"
-          decoding="async"
-        />
-        <div>
-          <h2 id="about-title" class="section-title">About</h2>
-          <p>
-            I'm drawn to the parts of software where correctness is measurable: APIs with typed
-            contracts, pipelines you can rerun, algorithms you can benchmark. Working on product
-            data at FCP Euro has been a good teacher of why clean schemas matter.
-          </p>
-          <p>
-            Outside of class I build small, finished things, because shipping is where the
-            learning sticks. This site is one of them. The sorting in the header works the same
-            way my visualizer does: a generator emits compare and swap events, and the page
-            replays them. The sentence under it is split up the way a language model tokenizes
-            text, which is a small nod to the AI work I want to do more of.
-          </p>
-        </div>
-      </section>
+    <!-- =================== TASKBAR =================== -->
+    <div class="taskbar">
+      <a class="start" href="#top" aria-label="Artyom Simitian, back to top">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1 1h6v6H1z" class="ico-start-a" /><path d="M9 1h6v6H9z" class="ico-start-b" /><path d="M1 9h6v6H1z" class="ico-start-c" /><path d="M9 9h6v6H9z" class="ico-start-d" /></svg>
+        Start
+      </a>
+      <nav class="tasks-nav" aria-label="Primary">
+        <a href="#work">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#about">About</a>
+        <a href="#contact" class="topbar-cta">Say hello</a>
+      </nav>
+      <div class="tray">
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch to dark mode">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        </button>
+        <span class="clock" id="clock">Los Angeles</span>
+      </div>
+    </div>
 
-      <!-- =================== CONTACT =================== -->
-      <section id="contact" class="contact" aria-labelledby="contact-title">
-        <h2 id="contact-title">Say hello</h2>
-        <a class="contact-mail" href="mailto:artyomsimitian@gmail.com">artyomsimitian@gmail.com</a>
-        <p class="contact-links">
-          <a href="https://github.com/ArtyomSimitian" target="_blank" rel="noopener noreferrer">GitHub</a>
-          <a href="https://linkedin.com/in/artyom-simitian" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-          <a class="is-primary" href="./assets/Artyom_Simitian_Resume.pdf" download="Artyom_Simitian_Resume.pdf" target="_blank" rel="noopener noreferrer">Résumé (PDF)</a>
-        </p>
-      </section>
-    </main>
-
-    <footer class="foot">
-      <span>© 2026 Artyom Simitian</span>
-      <span>Built by hand with HTML, CSS, and JavaScript. No frameworks.</span>
-    </footer>
-
-    <script src="script.js?v=11" defer></script>
+    <script src="script.js?v=12" defer></script>
   </body>
 </html>

@@ -7,20 +7,20 @@
 
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   // Palette the demos draw with (names kept from the first theme):
-  // chalk = text, coral = accent (blue), sky = warm (orange),
-  // ink = surface, inkDeep = inset well. Re-read when the theme flips.
+  // chalk = text, coral = accent, sky = warm, ink = surface,
+  // inkDeep = the demo screen. Values come from the --demo-* tokens in
+  // style.css and are re-read when the theme flips.
   const C = {};
   const readPalette = () => {
     const css = getComputedStyle(document.documentElement);
     const v = (name, fb) => css.getPropertyValue(name).trim() || fb;
-    const isDark = css.getPropertyValue("color-scheme").trim() === "dark";
-    C.chalk = v("--text", "#2f3850");
-    C.chalk45 = isDark ? "rgba(243,239,228,0.45)" : "rgba(47,56,80,0.45)";
-    C.coral = v("--accent", "#3d5be0");
-    C.sky = v("--warm", "#f0813f");
-    C.ink = v("--surface", "#e3e8f0");
-    C.inkDeep = v("--well", "#d7dde7");
-    C.accentFill = v("--accent-fill", "#c9d4ff");
+    C.chalk = v("--demo-text", "#000000");
+    C.chalk45 = v("--demo-muted", "rgba(0,0,0,0.42)");
+    C.coral = v("--demo-accent", "#000080");
+    C.sky = v("--demo-warm", "#d45500");
+    C.ink = v("--demo-surface", "#ffffff");
+    C.inkDeep = v("--demo-bg", "#ffffff");
+    C.accentFill = v("--demo-accent-fill", "#c6d0ff");
   };
   readPalette();
 
@@ -794,7 +794,7 @@
   const reflectTheme = () => {
     const theme = currentTheme();
     if (toggle) toggle.setAttribute("aria-label", theme === "dark" ? "Switch to light mode" : "Switch to dark mode");
-    if (metaTheme) metaTheme.setAttribute("content", theme === "dark" ? "#1b1816" : "#e3e8f0");
+    if (metaTheme) metaTheme.setAttribute("content", theme === "dark" ? "#0b2530" : "#0f7b7b");
     readPalette();
     build();
   };
@@ -815,7 +815,7 @@
   }
 
   /* Active nav link */
-  const navLinks = Array.from(document.querySelectorAll(".topbar nav a[href^='#']"));
+  const navLinks = Array.from(document.querySelectorAll(".tasks-nav a[href^='#']"));
   const sections = navLinks.map((a) => document.getElementById(a.hash.slice(1))).filter(Boolean);
   if (sections.length && "IntersectionObserver" in window) {
     const io = new IntersectionObserver(
@@ -826,5 +826,27 @@
       { rootMargin: "-30% 0px -60% 0px", threshold: [0, 0.2, 0.5] }
     );
     sections.forEach((s) => io.observe(s));
+  }
+
+  /* Window minimize buttons: collapse a window to its title bar */
+  document.querySelectorAll(".win-min").forEach((btn) => {
+    const win = btn.closest(".win");
+    if (!win) return;
+    btn.addEventListener("click", () => {
+      const open = btn.getAttribute("aria-expanded") !== "false";
+      btn.setAttribute("aria-expanded", String(!open));
+      btn.textContent = open ? "\u25A1" : "_";
+      btn.setAttribute("aria-label", btn.getAttribute("aria-label").replace(open ? "Minimize" : "Restore", open ? "Restore" : "Minimize"));
+      win.classList.toggle("is-min", open);
+    });
+  });
+
+  /* Taskbar clock, in the visitor's own time */
+  const clock = document.getElementById("clock");
+  if (clock) {
+    const fmt = new Intl.DateTimeFormat(undefined, { hour: "numeric", minute: "2-digit" });
+    const tickClock = () => { clock.textContent = fmt.format(new Date()); };
+    tickClock();
+    window.setInterval(tickClock, 15000);
   }
 })();

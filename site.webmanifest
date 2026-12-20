@@ -6,7 +6,7 @@
     { "src": "/assets/favicon-192.png", "sizes": "192x192", "type": "image/png" },
     { "src": "/assets/favicon-512.png", "sizes": "512x512", "type": "image/png" }
   ],
-  "theme_color": "#e3e8f0",
-  "background_color": "#e3e8f0",
+  "theme_color": "#0f7b7b",
+  "background_color": "#0f7b7b",
   "display": "standalone"
 }
