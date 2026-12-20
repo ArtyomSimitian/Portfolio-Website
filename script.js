@@ -342,23 +342,25 @@
         }
         window.setTimeout(step, Object.hasOwn(delays, algo) ? delays[algo] : 80);
       };
-      window.setTimeout(step, 700);
+      window.setTimeout(step, 450);
     };
 
+    // Picking an algorithm only selects it; the name sorts when the
+    // visitor presses "Shuffle and sort again".
     btns.forEach((b) =>
       b.addEventListener("click", () => {
         if (!Object.hasOwn(sorts, b.dataset.algo)) return;
         btns.forEach((x) => x.classList.toggle("is-on", x === b));
         algo = b.dataset.algo;
-        start();
+        if (elSwapsLabel) elSwapsLabel.textContent = algo === "merge" ? "writes" : "swaps";
       })
     );
     document.getElementById("shuffle").addEventListener("click", start);
 
-    // Opening: show the name sorted for a beat, then scramble and sort.
+    // Opening: the name sits sorted until the visitor asks for a shuffle.
     fit();
     render(letters.map((l) => l.key));
-    window.setTimeout(start, reduceMotion ? 0 : 900);
+    elStatus.textContent = "sorted";
   })();
 
   /* =====================================================================

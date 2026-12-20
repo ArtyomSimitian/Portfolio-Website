@@ -29,7 +29,7 @@
     <link rel="apple-touch-icon" sizes="180x180" href="./assets/apple-touch-icon.png" />
     <link rel="manifest" href="./site.webmanifest" />
 
-    <link rel="stylesheet" href="style.css?v=10" />
+    <link rel="stylesheet" href="style.css?v=11" />
 
     <script type="application/ld+json">
       {
@@ -115,7 +115,7 @@
           <dl class="statusbar counters" aria-live="off">
             <div><dt>compares</dt><dd id="c-compares">0</dd></div>
             <div><dt id="c-swaps-label">swaps</dt><dd id="c-swaps">0</dd></div>
-            <div><dt>status</dt><dd id="c-status">sorting</dd></div>
+            <div><dt>status</dt><dd id="c-status">sorted</dd></div>
           </dl>
         </section>
 
@@ -204,14 +204,18 @@
               <p class="project-when">Fall 2026 to present · Python, pytest · Senior project, 4-person team</p>
               <h3 id="p-greenshift-title">GreenShift</h3>
               <p>
-                A carbon-aware job scheduler in Python that shifts flexible jobs into cleaner-grid
-                hours. In simulation on real CAISO grid data, it cut CO2 emissions 10–16% versus FIFO
-                across 200 jobs and 5 random seeds, with zero missed deadlines. I built the CAISO
-                OASIS data pipeline (forecast downloader, cleaning, and actual-emissions importer)
-                and wrote all 83 pytest tests.
+                A carbon-aware job scheduler in Python that shifts flexible cloud jobs into
+                cleaner-grid hours without missing their deadlines. Backtested over all of 2020 on
+                the Let's Wait Awhile California carbon-intensity dataset: across 18,300 simulated
+                jobs it cut emissions 9.5% versus running them immediately (8.9% using only a
+                24-hour persistence forecast), with zero missed deadlines across five random seeds.
+                I built the data pipelines (CAISO OASIS downloads and the full-year dataset), the
+                FIFO and carbon-aware schedulers, the simulation and backtest, and all 129 pytest
+                tests.
               </p>
               <p class="project-links">
                 <a class="btn" href="https://github.com/Greenshift-490/Greenshift" target="_blank" rel="noopener noreferrer">Source</a>
+                <a class="btn" href="https://doi.org/10.1145/3464298.3493399" target="_blank" rel="noopener noreferrer">Dataset paper</a>
               </p>
             </div>
           </div>
@@ -455,6 +459,6 @@
       </div>
     </div>
 
-    <script src="script.js?v=12" defer></script>
+    <script src="script.js?v=13" defer></script>
   </body>
 </html>

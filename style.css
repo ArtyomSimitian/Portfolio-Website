@@ -593,7 +593,7 @@ p {
   border-color: var(--hi) var(--lo-2) var(--lo-2) var(--hi);
   box-shadow: inset -0.03em -0.03em 0 var(--lo);
   transform: translate(calc(var(--col) * 1.42em), calc(var(--row) * 1.7em));
-  transition: transform 0.32s steps(5);
+  transition: transform 0.32s cubic-bezier(0.2, 0.9, 0.25, 1.1);
   will-change: transform;
 }
 
@@ -661,7 +661,7 @@ p {
   white-space: pre-wrap;
   padding: 0.08em 0;
   opacity: 0;
-  transition: opacity 0.2s steps(2);
+  transition: opacity 0.22s ease;
   box-decoration-break: clone;
   -webkit-box-decoration-break: clone;
 }
@@ -857,7 +857,7 @@ p {
 }
 
 .gs-job {
-  transition: transform 1.1s steps(8);
+  transition: transform 1.1s cubic-bezier(0.2, 0.9, 0.25, 1);
 }
 
 .project-when {
@@ -962,7 +962,7 @@ p {
   height: 100%;
   width: 0;
   background-image: repeating-linear-gradient(90deg, var(--demo-accent) 0 8px, transparent 8px 10px);
-  transition: width 0.9s steps(10);
+  transition: width 0.9s cubic-bezier(0.2, 0.9, 0.25, 1);
 }
 
 .audit-row b.is-flag,
